@@ -1,21 +1,19 @@
 The goal of this document is to consolidate a high-level work plan that will serve as a foundation for developing a structured roadmap. By establishing a clear list of key topics, we aim to guide focused efforts, identify priority areas, and outline necessary milestones. This roadmap will facilitate alignment across teams and ensure that our progress is consistent with our shared objectives.
 
-Everyone is invited to contribute to this (high-level) list of topics, adding any area of interest or relevant expertise that could enhance our collective work. Input from all contributors is essential to building a comprehensive and practical roadmap.
+## High-Level Work Plan: Topics and Contributor Interests
 
-**Topics of interest (draft):**
+This table organizes contributions to each topic, allowing members to indicate their interest and planned contributions. 
 
-1. **Standardization of Format**: 
-   - Define format and establish consistent metadata requirements to improve compatibility and ease of use.
+| Topic                               | Description                                                                                                     | Interested Members             | Planned Contributions                 |
+|-------------------------------------|-----------------------------------------------------------------------------------------------------------------|--------------------------------|---------------------------------------|
+| **Standardization of Format**       | Define format and establish consistent metadata requirements for compatibility and usability                   | Christophe N, [Name2], ...          | [CN: Define metadata requirements]  |
+| **Pyramiding & Multiscale Overviews** | Develop guidelines for generating multiscale pyramids to support efficient visualization and analysis           | [Christophe N], [Name3], ...          | [CN:Draft examples]   |
+| **Coordinates & GeoTransform**      | Clarify handling of coordinates with GeoTransform requirements and OGC standards for interoperability          | [Name2], [Name4], ...          | |
+| **Supported Common Dataset Types**  | Refine specs for core dataset types, covering 2D RGB multiband rasters, 3D time series, and other use cases     | [Christophe N], [Name5], ...          | [CN: Provide examples] |
+| **Examples & Case Studies**         | Create practical examples to illustrate spec application across scenarios, with sample metadata and config      | [Name2], [Name6], ...          |      |
 
-2. **Pyramiding and Multiscale Overviews**: 
-   - Complete guidelines for generating multiscale pyramids to support efficient visualization and analysis at different resolutions.
+### Contribution Guidelines
+- **Interested Members**: Indicate your name under the topics you wish to contribute to.
+- **Planned Contributions**: Specify what you plan to contribute (e.g., "draft guidelines," "provide examples," "review standards").
 
-3. **Coordinates**:
-   - Clarify coordinates including handling with  GeoTransform requirements (origin offsets) and alignment with OGC standards to facilitate broader interoperability.
-
-4. **Supported Common Dataset Types**:
-   - Refine specifications for core dataset types, including 2D RGB multiband rasters and 3D time series, to cover typical use cases in geospatial and time-based analyses.
-
-5. **Examples and Case Studies**:
-   - Provide practical examples and case studies to illustrate spec application across typical scenarios, offering sample metadata and processing configurations.
-
+This table will act as a living document to support roadmap development, aligning efforts with project goals. Please add your input directly to the table and update it as work progresses.
