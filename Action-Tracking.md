@@ -5,7 +5,8 @@ This page is dedicated to tracking the progress of key actions within our projec
 | Id  | Action Name           | Assigned to    | Status       | Created       |
 | --- | ---------------------- | -------------- | ------------ | ------------- |
 | 1   | Create action tracking table   | Christophe Noël      | Completed | 2024-11-06    |
-| 1   | Restore PR contributions (lost during split)   | Christophe Noël      | Completed | 2024-11-06    || 1   | Restore PR contributions (lost during split)   | Christophe Noël      | Completed | 2024-11-06    |
+| 2   | Restore PR contributions (lost during split)   | Christophe Noël      | Pending | 2024-11-06    |
+| 3   | Get information about OGC GoToMeeting   | Christophe Noël      | Pending | 2024-11-06    |
 
 ## How to Use This Table
 
