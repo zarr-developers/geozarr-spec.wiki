@@ -1,3 +1,5 @@
+> ⚠️ Feel free to refactor totally the page
+
 The goal of this document is to consolidate a high-level work plan that will serve as a foundation for developing a structured roadmap. By establishing a clear list of key topics, we aim to guide focused efforts, identify priority areas, and outline necessary milestones. This roadmap will facilitate alignment across teams and ensure that our progress is consistent with our shared objectives.
 
 ## High-Level Work Plan: Topics and Contributor Interests
