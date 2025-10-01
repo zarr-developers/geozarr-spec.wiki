@@ -24,7 +24,6 @@ Key topics to finalise in particular (some sections are early draft only). :
 
 **Objective:** Undergo the official OGC review of the document for approval.
 
-### 4. Version 1.1.0 (and beyond)
+### 4. Next Steps - Version 1.1 and beyond)
 
 **Objective:** Extend the specification by addressing more complex topics.
-
