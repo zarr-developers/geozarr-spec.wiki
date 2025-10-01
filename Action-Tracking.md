@@ -1,6 +1,10 @@
 This page is dedicated to tracking the progress of key actions within our project. Each action is assigned to a team member, with updates on their status and the date each action was created. Regularly updating this table will help maintain clear accountability and visibility across the team.
 
-## Current Action Items
+## Current Actions
+
+None.
+
+## Actions Completed
 
 | Id  | Action Name           | Assigned to    | Status       | Created       |
 | --- | ---------------------- | -------------- | ------------ | ------------- |
