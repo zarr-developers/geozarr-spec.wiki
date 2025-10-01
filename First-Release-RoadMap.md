@@ -1,6 +1,6 @@
-After almost two years of reflection and discussion, the motivation is to **deliver a first version** of the GeoZarr specification.
+This is a **high-level roadmap** for the delivery of the **first version** of the GeoZarr specification. It outlines the main stages and priorities, without going into detailed task planning.
 
-A release will only be achievable within a reasonable timeframe if **priority is given to essential topics**, and **consensus** is reached on more sensitive matters.
+After almost two years of reflection and discussion, the motivation is to deliver a first version of the GeoZarr specification. A release will only be achievable within a reasonable timeframe if **priority is given to essential topics**, and **consensus** is reached on more sensitive matters.
 
 The following roadmap sets out the intended stages:
 
