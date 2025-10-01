@@ -1,6 +1,6 @@
 After almost two years of reflection and discussion, the motivation is to **deliver a first version** of the GeoZarr specification.
 
-A release will only be achievable within a reasonable timeframe if **priority is given to essential topics**, and **consensus **is reached on more sensitive matters.
+A release will only be achievable within a reasonable timeframe if **priority is given to essential topics**, and **consensus** is reached on more sensitive matters.
 
 The following roadmap sets out the intended stages:
 
