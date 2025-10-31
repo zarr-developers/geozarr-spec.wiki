@@ -22,3 +22,7 @@ The following writings aim to introduce the fundamental concepts of geospatial d
 :link: [Join the meeting now](https://meet.google.com/jth-rstn-fwb) (or [by phone](https://tel.meet/jth-rstn-fwb?pin=9845739928663))
 
 📝 [Minutes](https://hackmd.io/t2DWpX1iQEWMKx1Fi4Px7A)
+
+## Useful Resources
+
+* GeoZarr Examples: https://developmentseed.org/geozarr-examples/
